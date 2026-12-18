@@ -1,0 +1,3 @@
+Lifecycle acceptance fixture
+mode=rewritten
+replacement=prior anchor removed
