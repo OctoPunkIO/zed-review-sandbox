@@ -1,0 +1,3 @@
+Private edits stay in the review queue.
+Removed drafts are not published.
+Submit once after reading back the queue.
