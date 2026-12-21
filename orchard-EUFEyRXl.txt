@@ -1,4 +1,6 @@
+New head only.
 Orchard first line.
 Amber navigation target.
 Violet unchanged anchor.
 End of original orchard.
+Revised orchard ending.
